@@ -1,0 +1,6 @@
+bono,plazo_anios,tasa_cupon_anual,frecuencia_cupon,valor_nominal
+M 3A,3,0.07,2,100
+M 5A,5,0.075,2,100
+M 10A,10,0.0775,2,100
+M 20A,20,0.08,2,100
+M 30A,30,0.0825,2,100
